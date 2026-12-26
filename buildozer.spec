@@ -5,7 +5,7 @@ package.domain = org.wtvb01
 source.dir = .
 source.include_exts = py
 version = 0.1
-requirements = python3,kivy,pyjnius,usb4a,usbserial4a
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0,pyjnius==1.6.1,usb4a,usbserial4a
 orientation = portrait
 fullscreen = 0
 
@@ -16,7 +16,7 @@ android.minapi = 24
 android.ndk = 25b
 android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
-p4a.branch = master
+p4a.branch = v2024.01.21
 
 [buildozer]
 log_level = 2
