@@ -17,6 +17,7 @@ android.ndk = 25b
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 p4a.branch = v2024.01.21
+android.enable_androidx = False
 
 [buildozer]
 log_level = 2
