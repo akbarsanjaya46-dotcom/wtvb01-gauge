@@ -10,7 +10,6 @@ orientation = portrait
 fullscreen = 0
 
 android.permissions = android.permission.USB_PERMISSION
-android.features = android.hardware.usb.host
 android.api = 33
 android.minapi = 24
 android.ndk = 25b
